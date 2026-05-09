@@ -1,0 +1,6 @@
+Machine Learning Engineer
+
+We are hiring a Machine Learning Engineer to build production-ready AI services. The candidate should have strong Python, SQL, Machine Learning, NLP, Pandas, NumPy, FastAPI, Docker, Git, AWS, and Linux experience. Responsibilities include building data pipelines, training models, evaluating model performance, deploying APIs, and collaborating with product teams.
+
+Preferred skills include Deep Learning, PyTorch or TensorFlow, Data Analysis, and experience deploying scalable services.
+

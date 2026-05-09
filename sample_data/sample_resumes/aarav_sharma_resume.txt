@@ -1,0 +1,11 @@
+Aarav Sharma
+
+Machine Learning Engineer with 4 years of experience building NLP products and analytics workflows. Skilled in Python, SQL, Machine Learning, NLP, Pandas, NumPy, FastAPI, Docker, Git, AWS, and Linux. Built REST APIs for model inference, created automated data processing pipelines, and deployed services using Docker on cloud infrastructure.
+
+Projects:
+- Resume ranking system using TF-IDF, cosine similarity, and FastAPI.
+- Customer support text classifier using PyTorch and scikit-learn.
+
+Education:
+B.Tech Computer Science
+

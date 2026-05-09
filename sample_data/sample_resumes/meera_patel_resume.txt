@@ -1,0 +1,11 @@
+Meera Patel
+
+Full Stack Developer with experience in React, JavaScript, TypeScript, Node.js, HTML, CSS, Git, Docker, and AWS. Built dashboard interfaces and backend services for internal HR tools. Comfortable with SQL databases and API integration.
+
+Projects:
+- HR analytics dashboard using React and Node.js.
+- Document upload workflow with authentication and reporting.
+
+Education:
+B.E. Information Technology
+

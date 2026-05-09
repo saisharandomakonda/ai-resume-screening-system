@@ -1,0 +1,11 @@
+Rohan Iyer
+
+Data Analyst with 3 years of experience in Data Analysis, SQL, Python, Pandas, NumPy, and dashboard reporting. Created automated reports for business teams and analyzed product usage trends. Familiar with Git and Linux command-line workflows.
+
+Projects:
+- Sales forecasting report using Python and SQL.
+- Data quality checks for customer datasets.
+
+Education:
+M.Sc. Statistics
+

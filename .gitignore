@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.DS_Store
+*.log
+.streamlit/
+backend/data/
+*.db
+*.sqlite3
+.pytest_cache/
+.mypy_cache/
+
+
+.vercel
